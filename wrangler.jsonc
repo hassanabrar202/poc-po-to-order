@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "poc-po-to-order",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": false,
+  "routes": [{ "pattern": "po-to-order.hassanabrar.com", "custom_domain": true }],
+  "assets": { "directory": "public", "binding": "ASSETS" },
+  "ai": { "binding": "AI" },
+  "durable_objects": {
+    "bindings": [
+      { "name": "CUSTOMER_DB", "class_name": "CustomerDb" },
+      { "name": "LIMITS", "class_name": "Limits" }
+    ]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["CustomerDb", "Limits"] }],
+  // Keeps the shared demo inside the free daily AI allowance.
+  "vars": { "MODEL": "@cf/mistralai/mistral-small-3.1-24b-instruct", "LIVE_READS_PER_DAY": "35", "LIVE_READS_PER_IP": "8" },
+  "observability": { "enabled": true, "traces": { "enabled": true } }
+}

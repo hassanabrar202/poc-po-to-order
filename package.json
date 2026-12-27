@@ -1,0 +1,25 @@
+{
+  "name": "poc-po-to-order",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "samples": "node samples/make.mjs",
+    "test": "node --test 'test/*.test.ts'",
+    "evals": "node evals/run.mjs",
+    "types": "wrangler types",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "hono": "^5.0.6"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.5.438",
+    "typescript": "^7.1.2",
+    "wrangler": "^4.177.0"
+  }
+}

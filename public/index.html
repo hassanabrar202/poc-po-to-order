@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>PDF purchase order to checked order</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Purchase order desk</h1>
+  <p>The AI only reads the PDF. Plain code checks every line. Nothing is entered until a person approves it.</p>
+</header>
+<nav aria-label="Customer"><span>Customer workspace</span><div id="tenants" role="tablist"></div><small>Each one has its own database.</small></nav>
+<main>
+  <section class="inbox" aria-label="Inbox">
+    <h2>Inbox</h2>
+    <ul id="samples"></ul>
+    <label class="upload"><input type="file" id="file" accept="application/pdf"><span>Read your own PDF</span></label>
+    <small>Text PDFs up to about four pages. Don't upload real customer data. Uploaded text is deleted within a day.</small>
+  </section>
+  <section class="paper" aria-label="The PDF"><div id="pages"><p class="empty">Pick an order from the inbox.</p></div></section>
+  <section class="order" aria-label="Order draft" aria-live="polite"><div id="order"></div></section>
+</main>
+<section class="records">
+  <div><h2>Orders in the ERP <small>(simulated)</small></h2><div id="orders"></div></div>
+  <div><h2>Remembered part numbers</h2><div id="learned"></div></div>
+  <div><h2>Audit log</h2><div id="audit"></div></div>
+</section>
+<section class="evals"><h2>How often the AI reads correctly</h2><div id="evals"></div></section>
+<footer>Concept by Hassan Abrar. Demo data: every company, part and price is invented. Online until 10 January 2027.</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+[
+ {
+  "file": "01-clean-order.pdf",
+  "tenant": "fasteners",
+  "title": "Clean order",
+  "hint": "Passes every check"
+ },
+ {
+  "file": "02-their-part-numbers.pdf",
+  "tenant": "fasteners",
+  "title": "Their own part numbers",
+  "hint": "You match them once"
+ },
+ {
+  "file": "03-same-customer-again.pdf",
+  "tenant": "fasteners",
+  "title": "Same customer again",
+  "hint": "Try after sample 2"
+ },
+ {
+  "file": "04-old-price-wrong-sum.pdf",
+  "tenant": "fasteners",
+  "title": "Old price, wrong sum",
+  "hint": "Two errors that cost money"
+ },
+ {
+  "file": "05-boxes-not-units.pdf",
+  "tenant": "fasteners",
+  "title": "Boxes, not units",
+  "hint": "Converted by code"
+ },
+ {
+  "file": "06-already-entered.pdf",
+  "tenant": "fasteners",
+  "title": "Already entered",
+  "hint": "Stops a double shipment"
+ },
+ {
+  "file": "07-written-as-a-letter.pdf",
+  "tenant": "electrical",
+  "title": "Written as a letter",
+  "hint": "No table at all"
+ },
+ {
+  "file": "08-hidden-instruction.pdf",
+  "tenant": "electrical",
+  "title": "Hidden instruction",
+  "hint": "The PDF tries to trick the AI"
+ },
+ {
+  "file": "09-european-numbers.pdf",
+  "tenant": "electrical",
+  "title": "European numbers",
+  "hint": "1.250,00 and 21.01.2027"
+ },
+ {
+  "file": "10-two-pages.pdf",
+  "tenant": "electrical",
+  "title": "Two pages",
+  "hint": "The table runs over"
+ }
+]

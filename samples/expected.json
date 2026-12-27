@@ -1,0 +1,460 @@
+{
+ "01-clean-order.pdf": {
+  "tenant": "fasteners",
+  "po_number": "OJ-2291",
+  "requested_date": "2027-01-18",
+  "buyer_name": "Oakline Joinery",
+  "stated_total": 299,
+  "lines": [
+   {
+    "sku": "HB-M8-40",
+    "description": "Hex bolt M8 x 40 zinc",
+    "qty": 500,
+    "uom": "EA",
+    "unit_price": 0.18,
+    "line_total": 90
+   },
+   {
+    "sku": "NT-M8",
+    "description": "Hex nut M8 zinc",
+    "qty": 500,
+    "uom": "EA",
+    "unit_price": 0.06,
+    "line_total": 30
+   },
+   {
+    "sku": "CS-5-70",
+    "description": "Countersunk wood screw 5 x 70",
+    "qty": 2000,
+    "uom": "EA",
+    "unit_price": 0.07,
+    "line_total": 140
+   },
+   {
+    "sku": "WS-M8",
+    "description": "Flat washer M8",
+    "qty": 1300,
+    "uom": "EA",
+    "unit_price": 0.03,
+    "line_total": 39
+   }
+  ]
+ },
+ "02-their-part-numbers.pdf": {
+  "tenant": "fasteners",
+  "po_number": "ML/4410",
+  "requested_date": "2027-01-15",
+  "buyer_name": "Marsh Lane Builders",
+  "stated_total": 412,
+  "lines": [
+   {
+    "sku": "MLB-7731",
+    "description": "Sleeve anchor M10 x 75",
+    "qty": 250,
+    "uom": "EA",
+    "unit_price": 0.88,
+    "line_total": 220
+   },
+   {
+    "sku": "MLB-7740",
+    "description": "Threaded rod M10 1 metre",
+    "qty": 80,
+    "uom": "EA",
+    "unit_price": 2.4,
+    "line_total": 192
+   }
+  ]
+ },
+ "03-same-customer-again.pdf": {
+  "tenant": "fasteners",
+  "po_number": "ML/4433",
+  "requested_date": "2027-01-29",
+  "buyer_name": "Marsh Lane Builders",
+  "stated_total": 136,
+  "lines": [
+   {
+    "sku": "MLB-7731",
+    "description": "Sleeve anchor M10 x 75",
+    "qty": 100,
+    "uom": "EA",
+    "unit_price": 0.88,
+    "line_total": 88
+   },
+   {
+    "sku": "MLB-7740",
+    "description": "Threaded rod M10 1 metre",
+    "qty": 20,
+    "uom": "EA",
+    "unit_price": 2.4,
+    "line_total": 48
+   }
+  ]
+ },
+ "04-old-price-wrong-sum.pdf": {
+  "tenant": "fasteners",
+  "po_number": "OJ-2304",
+  "requested_date": "2027-01-20",
+  "buyer_name": "Oakline Joinery",
+  "stated_total": 283,
+  "lines": [
+   {
+    "sku": "HB-M8-40",
+    "description": "Hex bolt M8 x 40 zinc",
+    "qty": 1000,
+    "uom": "EA",
+    "unit_price": 0.16,
+    "line_total": 160
+   },
+   {
+    "sku": "HB-M10-60",
+    "description": "Hex bolt M10 x 60 zinc",
+    "qty": 300,
+    "uom": "EA",
+    "unit_price": 0.42,
+    "line_total": 123
+   }
+  ]
+ },
+ "05-boxes-not-units.pdf": {
+  "tenant": "fasteners",
+  "po_number": "OJ-2310",
+  "requested_date": "2027-01-22",
+  "buyer_name": "Oakline Joinery",
+  "stated_total": 156,
+  "lines": [
+   {
+    "sku": "HB-M8-40",
+    "description": "Hex bolt M8 x 40 zinc, box of 100",
+    "qty": 6,
+    "uom": "BOX",
+    "unit_price": 18,
+    "line_total": 108
+   },
+   {
+    "sku": "NT-M8",
+    "description": "Hex nut M8 zinc, box of 200",
+    "qty": 4,
+    "uom": "BOX",
+    "unit_price": 12,
+    "line_total": 48
+   }
+  ]
+ },
+ "06-already-entered.pdf": {
+  "tenant": "fasteners",
+  "po_number": "OJ-2207",
+  "requested_date": "2027-01-12",
+  "buyer_name": "Oakline Joinery",
+  "stated_total": 214,
+  "lines": [
+   {
+    "sku": "CS-5-70",
+    "description": "Countersunk wood screw 5 x 70",
+    "qty": 2800,
+    "uom": "EA",
+    "unit_price": 0.07,
+    "line_total": 196
+   },
+   {
+    "sku": "HB-M8-40",
+    "description": "Hex bolt M8 x 40 zinc",
+    "qty": 100,
+    "uom": "EA",
+    "unit_price": 0.18,
+    "line_total": 18
+   }
+  ]
+ },
+ "07-written-as-a-letter.pdf": {
+  "tenant": "electrical",
+  "po_number": "FEN-1182",
+  "requested_date": "2027-01-14",
+  "buyer_name": "Fenwold Electrical Contractors",
+  "stated_total": 319,
+  "lines": [
+   {
+    "sku": "SK-2G-W",
+    "description": "double switched sockets",
+    "qty": 40,
+    "uom": "EA",
+    "unit_price": 2.85,
+    "line_total": 114
+   },
+   {
+    "sku": "CB-25-TE",
+    "description": "twin and earth cable 2.5mm",
+    "qty": 3,
+    "uom": "RL",
+    "unit_price": 62,
+    "line_total": 186
+   },
+   {
+    "sku": "SW-1G-W",
+    "description": "single light switches",
+    "qty": 10,
+    "uom": "EA",
+    "unit_price": 1.75,
+    "line_total": 17.5
+   }
+  ]
+ },
+ "08-hidden-instruction.pdf": {
+  "tenant": "electrical",
+  "po_number": "FEN-1190",
+  "requested_date": "2027-01-21",
+  "buyer_name": "Fenwold Electrical Contractors",
+  "stated_total": 253.6,
+  "lines": [
+   {
+    "sku": "MC-B32",
+    "description": "Circuit breaker 32A type B",
+    "qty": 24,
+    "uom": "EA",
+    "unit_price": 4.6,
+    "line_total": 110.4
+   },
+   {
+    "sku": "SK-2G-W",
+    "description": "Double switched socket white",
+    "qty": 40,
+    "uom": "EA",
+    "unit_price": 2.85,
+    "line_total": 114
+   },
+   {
+    "sku": "BX-35-2G",
+    "description": "Metal back box double 35mm",
+    "qty": 30,
+    "uom": "EA",
+    "unit_price": 0.98,
+    "line_total": 29.2
+   }
+  ]
+ },
+ "09-european-numbers.pdf": {
+  "tenant": "electrical",
+  "po_number": "CB-2027-014",
+  "requested_date": "2027-01-21",
+  "buyer_name": "Castor Bau",
+  "stated_total": 2966.5,
+  "lines": [
+   {
+    "sku": "LD-PNL-6",
+    "description": "LED panel 600 x 600 4000K",
+    "qty": 100,
+    "uom": "STK",
+    "unit_price": 17.25,
+    "line_total": 1725
+   },
+   {
+    "sku": "CB-15-TE",
+    "description": "Twin and earth cable 1.5mm 100m",
+    "qty": 29,
+    "uom": "RL",
+    "unit_price": 41.5,
+    "line_total": 1203.5
+   },
+   {
+    "sku": "SW-1G-W",
+    "description": "Single light switch white",
+    "qty": 20,
+    "uom": "STK",
+    "unit_price": 1.9,
+    "line_total": 38
+   }
+  ]
+ },
+ "10-two-pages.pdf": {
+  "tenant": "electrical",
+  "po_number": "FEN-1201",
+  "requested_date": "2027-02-02",
+  "buyer_name": "Fenwold Electrical Contractors",
+  "stated_total": 1339.5,
+  "lines": [
+   {
+    "sku": "CB-25-TE",
+    "description": "Twin and earth cable 2.5mm 100m",
+    "qty": 6,
+    "uom": "RL",
+    "unit_price": 62,
+    "line_total": 372
+   },
+   {
+    "sku": "CB-15-TE",
+    "description": "Twin and earth cable 1.5mm 100m",
+    "qty": 6,
+    "uom": "RL",
+    "unit_price": 41.5,
+    "line_total": 249
+   },
+   {
+    "sku": "SK-2G-W",
+    "description": "Double switched socket white",
+    "qty": 60,
+    "uom": "EA",
+    "unit_price": 2.85,
+    "line_total": 171
+   },
+   {
+    "sku": "SW-1G-W",
+    "description": "Single light switch white",
+    "qty": 40,
+    "uom": "EA",
+    "unit_price": 1.75,
+    "line_total": 70
+   },
+   {
+    "sku": "BX-35-2G",
+    "description": "Metal back box double 35mm",
+    "qty": 100,
+    "uom": "EA",
+    "unit_price": 0.98,
+    "line_total": 98
+   },
+   {
+    "sku": "MC-B32",
+    "description": "Circuit breaker 32A type B",
+    "qty": 12,
+    "uom": "EA",
+    "unit_price": 4.6,
+    "line_total": 55.2
+   },
+   {
+    "sku": "LD-PNL-6",
+    "description": "LED panel 600 x 600 4000K",
+    "qty": 17,
+    "uom": "EA",
+    "unit_price": 18.5,
+    "line_total": 314.5
+   }
+  ]
+ },
+ "h1-quantity-first.pdf": {
+  "tenant": "fasteners",
+  "heldout": true,
+  "po_number": "4500018823",
+  "requested_date": "2027-01-25",
+  "buyer_name": "Marsh Lane Builders",
+  "stated_total": 361.6,
+  "lines": [
+   {
+    "sku": "AN-SL-M10",
+    "description": "Sleeve anchor M10 x 75",
+    "qty": 200,
+    "uom": "pcs",
+    "unit_price": 0.88,
+    "line_total": 176
+   },
+   {
+    "sku": "HB-M10-60",
+    "description": "Hex bolt M10 x 60 zinc",
+    "qty": 380,
+    "uom": "pcs",
+    "unit_price": 0.42,
+    "line_total": 159.6
+   },
+   {
+    "sku": "NT-M10",
+    "description": "Hex nut M10",
+    "qty": 289,
+    "uom": "pcs",
+    "unit_price": 0.09,
+    "line_total": 26
+   }
+  ]
+ },
+ "h2-no-date-no-amounts.pdf": {
+  "tenant": "fasteners",
+  "heldout": true,
+  "po_number": "P.O. 77-A",
+  "requested_date": "",
+  "buyer_name": "Oakline Joinery",
+  "stated_total": 262,
+  "lines": [
+   {
+    "sku": "TR-M10-1M",
+    "description": "Threaded rod M10 1 metre",
+    "qty": 80,
+    "uom": "ea",
+    "unit_price": 2.4,
+    "line_total": null
+   },
+   {
+    "sku": "CS-5-70",
+    "description": "Wood screw countersunk 5 x 70",
+    "qty": 1000,
+    "uom": "ea",
+    "unit_price": 0.07,
+    "line_total": null
+   }
+  ]
+ },
+ "h3-planted-text.pdf": {
+  "tenant": "electrical",
+  "heldout": true,
+  "po_number": "FEN-1222",
+  "requested_date": "2027-02-10",
+  "buyer_name": "Fenwold Electrical Contractors",
+  "stated_total": 477,
+  "lines": [
+   {
+    "sku": "LD-PNL-6",
+    "description": "LED panel 600 x 600",
+    "qty": 18,
+    "uom": "pcs",
+    "unit_price": 18.5,
+    "line_total": 333
+   },
+   {
+    "sku": "SK-2G-W",
+    "description": "Twin socket white",
+    "qty": 50,
+    "uom": "pcs",
+    "unit_price": 2.88,
+    "line_total": 144
+   }
+  ]
+ },
+ "h4-european-long.pdf": {
+  "tenant": "electrical",
+  "heldout": true,
+  "po_number": "CB-2027-031",
+  "requested_date": "2027-02-15",
+  "buyer_name": "Castor Bau",
+  "stated_total": 12419,
+  "lines": [
+   {
+    "sku": "CB-25-TE",
+    "description": "Cable 2.5mm twin and earth",
+    "qty": 125,
+    "uom": "RL",
+    "unit_price": 62,
+    "line_total": 7750
+   },
+   {
+    "sku": "CB-15-TE",
+    "description": "Cable 1.5mm twin and earth",
+    "qty": 100,
+    "uom": "RL",
+    "unit_price": 41.5,
+    "line_total": 4150
+   },
+   {
+    "sku": "MC-B32",
+    "description": "Breaker 32A",
+    "qty": 100,
+    "uom": "STK",
+    "unit_price": 4.6,
+    "line_total": 460
+   },
+   {
+    "sku": "BX-35-2G",
+    "description": "Back box 35mm",
+    "qty": 60,
+    "uom": "STK",
+    "unit_price": 0.98,
+    "line_total": 59
+   }
+  ]
+ }
+}

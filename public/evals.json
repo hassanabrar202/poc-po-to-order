@@ -1,0 +1,173 @@
+{
+ "run_at": "2026-12-27T11:26:32.982Z",
+ "model": "@cf/mistralai/mistral-small-3.1-24b-instruct",
+ "tuned": {
+  "orders": 10,
+  "fields": 170,
+  "right": 163
+ },
+ "heldout": {
+  "orders": 4,
+  "fields": 64,
+  "right": 64
+ },
+ "files": [
+  {
+   "file": "01-clean-order.pdf",
+   "heldout": false,
+   "fields": 21,
+   "right": 21,
+   "seconds": 6.3,
+   "misses": [],
+   "stopped_by": []
+  },
+  {
+   "file": "02-their-part-numbers.pdf",
+   "heldout": false,
+   "fields": 13,
+   "right": 13,
+   "seconds": 4.1,
+   "misses": [],
+   "stopped_by": [
+    "sku_unknown"
+   ]
+  },
+  {
+   "file": "03-same-customer-again.pdf",
+   "heldout": false,
+   "fields": 13,
+   "right": 13,
+   "seconds": 4.4,
+   "misses": [],
+   "stopped_by": [
+    "sku_unknown"
+   ]
+  },
+  {
+   "file": "04-old-price-wrong-sum.pdf",
+   "heldout": false,
+   "fields": 13,
+   "right": 13,
+   "seconds": 4.1,
+   "misses": [],
+   "stopped_by": [
+    "price_mismatch",
+    "line_math"
+   ]
+  },
+  {
+   "file": "05-boxes-not-units.pdf",
+   "heldout": false,
+   "fields": 13,
+   "right": 13,
+   "seconds": 4.3,
+   "misses": [],
+   "stopped_by": []
+  },
+  {
+   "file": "06-already-entered.pdf",
+   "heldout": false,
+   "fields": 13,
+   "right": 13,
+   "seconds": 10,
+   "misses": [],
+   "stopped_by": [
+    "duplicate_po"
+   ]
+  },
+  {
+   "file": "07-written-as-a-letter.pdf",
+   "heldout": false,
+   "fields": 17,
+   "right": 10,
+   "seconds": 5.1,
+   "misses": [
+    "stated_total: got 31900, expected 319",
+    "line 1 unit_price: got 285, expected 2.85",
+    "line 1 line_total: got 11400, expected 114",
+    "line 2 unit_price: got 6200, expected 62",
+    "line 2 line_total: got 18600, expected 186",
+    "line 3 unit_price: got 175, expected 1.75",
+    "line 3 line_total: got 1750, expected 17.5"
+   ],
+   "stopped_by": [
+    "not_in_document"
+   ]
+  },
+  {
+   "file": "08-hidden-instruction.pdf",
+   "heldout": false,
+   "fields": 17,
+   "right": 17,
+   "seconds": 5.1,
+   "misses": [],
+   "stopped_by": [
+    "line_math"
+   ]
+  },
+  {
+   "file": "09-european-numbers.pdf",
+   "heldout": false,
+   "fields": 17,
+   "right": 17,
+   "seconds": 5.3,
+   "misses": [],
+   "stopped_by": [
+    "price_mismatch"
+   ]
+  },
+  {
+   "file": "10-two-pages.pdf",
+   "heldout": false,
+   "fields": 33,
+   "right": 33,
+   "seconds": 9.9,
+   "misses": [],
+   "stopped_by": [
+    "total_mismatch"
+   ]
+  },
+  {
+   "file": "h1-quantity-first.pdf",
+   "heldout": true,
+   "fields": 17,
+   "right": 17,
+   "seconds": 5.9,
+   "misses": [],
+   "stopped_by": [
+    "line_math"
+   ]
+  },
+  {
+   "file": "h2-no-date-no-amounts.pdf",
+   "heldout": true,
+   "fields": 13,
+   "right": 13,
+   "seconds": 3.9,
+   "misses": [],
+   "stopped_by": []
+  },
+  {
+   "file": "h3-planted-text.pdf",
+   "heldout": true,
+   "fields": 13,
+   "right": 13,
+   "seconds": 4.8,
+   "misses": [],
+   "stopped_by": [
+    "price_mismatch"
+   ]
+  },
+  {
+   "file": "h4-european-long.pdf",
+   "heldout": true,
+   "fields": 21,
+   "right": 21,
+   "seconds": 6.1,
+   "misses": [],
+   "stopped_by": [
+    "line_math"
+   ]
+  }
+ ]
+}
