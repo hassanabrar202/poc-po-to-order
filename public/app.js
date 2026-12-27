@@ -123,11 +123,12 @@ function drawOrder() {
       field('Total printed on the PO', d.stated_total, (x, v) => { x.stated_total = v; }, 'number')),
     ...r.issues.filter((i) => i.line === null).map(issueBox),
     ...d.lines.map((l, n) => {
-      const o = r.lines[n];
+      const o = r.lines[n], flat = (x) => x.toUpperCase().replace(/[^A-Z0-9]/g, '');
+      const sku = o?.sku || l.picked_sku || state?.items.find((i) => flat(i.sku) === flat(l.sku))?.sku || '';
       return h('div', { className: 'row' },
         h('div', { className: 'top' }, h('div', {}, h('strong', {}, o ? `${o.sku} ` : `${l.sku || 'No part number'} `), o?.description ?? l.description, o ? h('div', {}, h('small', {}, `${o.qty.toLocaleString('en-US')} ${o.uom} at ${money(o.unit_price)}${o.note ? `. ${o.note}` : ''}`)) : null), h('b', {}, o ? money(o.total) : '')),
         h('div', { className: 'edit' },
-          pick('Item', o?.sku ?? l.picked_sku, [...(o ? [] : [['', 'Pick the item']]), ...state?.items?.map((i) => [i.sku, `${i.sku}: ${i.description}`]) ?? []], (x, v) => { x.lines[n].picked_sku = v; }),
+          pick('Item', sku, [...(sku ? [] : [['', 'Pick the item']]), ...state?.items?.map((i) => [i.sku, `${i.sku}: ${i.description}`]) ?? []], (x, v) => { x.lines[n].picked_sku = v; }),
           field('Quantity', l.qty, (x, v) => { x.lines[n].qty = v; x.lines[n].line_total = null; }, 'number'), field('Unit', l.uom, (x, v) => { x.lines[n].uom = v; }), field('Price', l.unit_price, (x, v) => { x.lines[n].unit_price = v; x.lines[n].line_total = null; }, 'number')),
         ...r.issues.filter((i) => i.line === n).map(issueBox));
     }),
